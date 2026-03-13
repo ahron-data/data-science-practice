@@ -1,1 +1,8 @@
-print("박아론 데이터사이언스 시작")
+import pandas as pd
+
+df = pd.read_csv("data/titles.csv")
+
+print(df.head())
+print(df.info())
+
+
